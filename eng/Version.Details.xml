@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Dependencies>
-  <Source Uri="https://github.com/maestro-auth-test/maestro-test-vmr" Mapping="maestro-test1" Sha="2f1474e7a74232cd8fdf55b2ca34e2f101ef4d73" BarId="101373" />
+  <Source Uri="https://github.com/maestro-auth-test/maestro-test-vmr" Mapping="maestro-test1" Sha="1f8577719939e4a7636367054895f5141d08d8ac" BarId="101376" />
   <!-- Elements contains all product dependencies -->
   <ProductDependencies>
   </ProductDependencies>
